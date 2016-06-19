@@ -8,3 +8,5 @@ Command|Desciption|Redo
 ---|---|---
 `%%%`|a percent character|false
 `%time_generated%`|the time that the generation function was first called for time_generated|false
+`%username%`|the username of the user who requested the page (WIP)|false
+`%password%`|the password of the user who requested the page (TEMP)|false
