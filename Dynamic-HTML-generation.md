@@ -6,5 +6,5 @@ This is a list of all the commands, followed by a short desciption of what they 
 
 Command|Desciption|Redo
 ---|---|---
-%%%|a percent character|false
-%time_generated%|the time that the generation function was first called for time_generated|false
+`%%%`|a percent character|false
+`%time_generated%`|the time that the generation function was first called for time_generated|false
