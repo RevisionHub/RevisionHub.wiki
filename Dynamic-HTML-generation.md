@@ -1,6 +1,6 @@
 One of the most important features of the RevisionHub code is the dynamic HTML generation. All commands take the form `%command_name%`, and are calculated on load.
 
-The code for the map of conversions is <a href="https://github.com/RevisionHub/Page/blob/master/Program.fs#L7">here</a> (Page/Program.fs val conversions : Map<string,bool*(unit->string)>). Each entry of the conversions takes the form `command_name, (redo, generation_function)`
+The code for the map of conversions is <a href="https://github.com/RevisionHub/Page/blob/master/Program.fs#L7">here</a> (Page/Program.fs val conversions : list\<string,bool*(unit\->string)>). Each entry of the conversions takes the form `command_name, (redo, generation_function)`
 
 This is a list of all the commands, followed by a short desciption of what they do:
 
