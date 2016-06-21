@@ -4,9 +4,9 @@ The code for the map of conversions is <a href="https://github.com/RevisionHub/P
 
 This is a list of all the commands, followed by a short desciption of what they do:
 
-Command|Desciption|Redo
----|---|---
-`%%%`|a percent character|false
-`%time_generated%`|the time that the generation function was first called for time_generated|false
-`%username%`|the username of the user who requested the page (WIP)|false
-`%password%`|the password of the user who requested the page (TEMP)|false
+Command|Desciption|Redo|Status
+---|---|---|---
+`%%%`|a percent character|false|Done
+`%time_generated%`|the time that the generation function was first called for time_generated|false|Done
+`%username%`|the username of the user who requested the page|false|WIP
+`%password%`|the Base64 encoded value of the SHA2-512 hash of the password|false|TMP
